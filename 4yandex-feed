@@ -2,7 +2,6 @@
 <yml_catalog date="2025-09-28 20:00">
   <shop>
     <name>Gold Dragon Tattoo</name>
-    <company>Gold Dragon</company>
     <url>https://golddragontattoo.ru</url>
     
     <currencies>
@@ -20,11 +19,13 @@
         <price>6000</price>
         <currencyId>RUB</currencyId>
         <categoryId>1</categoryId>
-        <picture>https://static.tildacdn.com/stor3465-3066-4136-b831-373231376534/73704744.jpg</picture>
-        <description>Профессиональные татуировки любой сложности от студии Gold Dragon</description>
-        <set-ids>tattoo-oktyabrsky</set-ids>
         
-        <!-- ОБЯЗАТЕЛЬНЫЕ ПАРАМЕТРЫ ДОЛЖНЫ БЫТЬ ПОСЛЕ set-ids -->
+        <!-- ОБЯЗАТЕЛЬНЫЕ ТЕГИ -->
+        <set-ids>tattoo-oktyabrsky</set-ids>
+        <picture>https://static.tildacdn.com/stor3465-3066-4136-b831-373231376534/73704744.jpg</picture>
+        <description>Профессиональные татуировки</description>
+        
+        <!-- ВСЕ 5 ОБЯЗАТЕЛЬНЫХ ПАРАМЕТРОВ -->
         <param name="рейтинг">5.0</param>
         <param name="число отзывов">52</param>
         <param name="годы опыта">10</param>
