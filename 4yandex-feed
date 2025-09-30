@@ -2,20 +2,34 @@
 <yml_catalog date="2025-09-28 20:00">
   <shop>
     <name>Gold Dragon Tattoo</name>
+    <company>Gold Dragon</company>
     <url>https://golddragontattoo.ru</url>
+    
     <currencies>
       <currency id="RUB" rate="1"/>
     </currencies>
+    
     <categories>
-      <category id="1">Услуги тату</category>
+      <category id="1">Татуировки</category>
     </categories>
+    
     <offers>
-      <offer id="1">
-        <name>Татуировки</name>
+      <offer id="1" available="true">
+        <name>Gold Dragon - Татуировки в Октябрьском</name>
         <url>https://golddragontattoo.ru</url>
         <price>6000</price>
         <currencyId>RUB</currencyId>
         <categoryId>1</categoryId>
+        <picture>https://static.tildacdn.com/stor3465-3066-4136-b831-373231376534/73704744.jpg</picture>
+        <description>Профессиональные татуировки любой сложности от студии Gold Dragon</description>
+        <set-ids>tattoo-oktyabrsky</set-ids>
+        
+        <!-- ОБЯЗАТЕЛЬНЫЕ ПАРАМЕТРЫ ДОЛЖНЫ БЫТЬ ПОСЛЕ set-ids -->
+        <param name="рейтинг">5.0</param>
+        <param name="число отзывов">52</param>
+        <param name="годы опыта">10</param>
+        <param name="регион">Октябрьский</param>
+        <param name="конверсия">2</param>
       </offer>
     </offers>
   </shop>
